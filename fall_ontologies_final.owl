@@ -1,0 +1,2845 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns="http://example.org/fall-ontology#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:ns1="http://example.org/urfall#"
+>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1003"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_393"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_257"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_304"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1580"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_61"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasRiskLevel">
+    <rdfs:label>has risk level</rdfs:label>
+    <rdfs:comment>Qualitative risk level assigned to an event.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Event"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#FallRiskLevel"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1285"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_932"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1275"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1598"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#hhMaxRatio">
+    <rdfs:label>HHmaxRatio</rdfs:label>
+    <rdfs:comment>Human height in frame / human standing height ratio.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#FeatureVector"/>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#URFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://example.org/urfall#hhMaxRatio">
+    <rdfs:label>hhMaxRatio</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:domain rdf:resource="http://example.org/urfall#Sample"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_798"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1503"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#hasAge">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Person"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_352"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_992"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#sourcePaperURL">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <rdfs:label>source paper URL</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Dataset"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1351"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_882"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1542"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1411"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1400"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_705"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#triggersEvent">
+    <rdfs:label>triggers event</rdfs:label>
+    <rdfs:comment>Frame that is considered to trigger an Event (e.g. FallEvent).</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#Event"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_138"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_373"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1283"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1499"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_725"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_372"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1526"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#heightWidthRatio">
+    <rdfs:label>height/width ratio</rdfs:label>
+    <rdfs:comment>Bounding box height to width ratio.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#FeatureVector"/>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#URFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1139"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_158"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_43"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_977"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_398"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_564"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_481"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#NearFallEvent">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#FallEvent"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1967"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1064"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1281"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_752"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#evidenceFromFrame">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#VideoEvidence"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1538"/>
+  <PoseState rdf:about="http://example.org/fall-ontology#Sitting">
+    <rdfs:label>Sitting</rdfs:label>
+  </PoseState>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_399"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_819"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1463"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#aboutVideo">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Event"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#Video"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_236"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1859"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1914"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1448"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_754"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1307"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_565"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1269"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_822"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_713"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1238"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1022"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_948"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_445"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1107"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasPostureSequence">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Person"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#PostureSequence"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1633"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1112"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_587"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_800"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1909"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1830"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1730"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasNextFrame">
+    <rdfs:label>has next frame</rdfs:label>
+    <rdfs:comment>Temporal successor relation between frames.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_747"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1731"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1665"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_51"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1465"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_48"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1193"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1216"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1955"/>
+  <FallDataset rdf:about="http://example.org/fall-ontology#UR_Fall_Dataset">
+    <datasetName>UR Fall Detection Dataset</datasetName>
+    <rdfs:comment>UR Fall Detection depth and RGB dataset with falls and ADL.</rdfs:comment>
+    <hasVideo>
+      <Video rdf:about="http://example.org/fall-ontology#UR_Video_example">
+        <videoDownloadURL rdf:resource="http://fenix.univ.rzeszow.pl/~mkepski/ds/uf/fall-01-cam0.avi"/>
+        <videoFilePath>videos/fall-01-cam0-rgb.avi</videoFilePath>
+      </Video>
+    </hasVideo>
+    <datasetURL rdf:resource="http://fenix.univ.rzeszow.pl/~mkepski/ds/uf.html"/>
+  </FallDataset>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1426"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1751"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1397"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1817"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_559"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_240"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#recordedForPerson">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorRecording"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#Person"/>
+    <rdfs:label>recorded for person</rdfs:label>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1727"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#depictsPerson">
+    <rdfs:label>depicts person</rdfs:label>
+    <rdfs:comment>Frame shows a particular person.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#Person"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1258"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_299"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1721"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1653"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1797"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_785"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_781"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1205"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1559"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_73"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_60"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_662"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1033"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1533"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#videoDownloadURL">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Video"/>
+    <rdfs:label>video download URL</rdfs:label>
+    <rdfs:comment>Direct URL to download the video if available.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_439"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1717"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1472"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1482"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/urfall#heightWidthRatio">
+    <rdfs:domain rdf:resource="http://example.org/urfall#Sample"/>
+    <rdfs:label>heightWidthRatio</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1184"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1812"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_202"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_178"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#occursInEnvironment">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Event"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#Environment"/>
+    <rdfs:label>occurs in environment</rdfs:label>
+    <rdfs:comment>Environment (Home, Office, CoffeeRoom, etc.) where an event happens.</rdfs:comment>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_885"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1671"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1569"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1189"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasFeatures">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#FrameFeatureVector"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_25"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#maxAccMag">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorWindow"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1627"/>
+  <FallDataset rdf:about="http://example.org/fall-ontology#Multicam_Fall_Dataset_Roboflow">
+    <datasetName>Multicam Fall Dataset - Roboflow project</datasetName>
+    <datasetURL rdf:resource="https://universe.roboflow.com/fall-detection-yuo1h/multicam-fall-dataset"/>
+  </FallDataset>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#bodyTiltAngle">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#PoseFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_416"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#majorMinorRatio">
+    <rdfs:label>major/minor ratio</rdfs:label>
+    <rdfs:comment>Major to minor axis ratio of person blob.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#FeatureVector"/>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#URFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_660"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1500"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1403"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1705"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_145"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_374"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#boundingBoxY">
+    <rdfs:label>bounding box Y</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Annotation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#boundingBoxWidth">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Annotation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    <rdfs:label>bounding box width</rdfs:label>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1657"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_709"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1415"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#isEndFrameOf">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#Event"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_831"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1697"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1237"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1344"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1530"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1245"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_324"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1458"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_884"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#aboutFrame">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Annotation"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:label>about frame</rdfs:label>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1843"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_157"/>
+  <FallDataset rdf:about="http://example.org/fall-ontology#Multicam_Fall_Dataset">
+    <hasImageSequence>
+      <ImageSequence rdf:about="http://example.org/fall-ontology#Multicam_Seq_example">
+        <imageFilePath>multicam/cam1/fall01/frame_0001.jpg</imageFilePath>
+      </ImageSequence>
+    </hasImageSequence>
+    <rdfs:comment>Multiple cameras fall dataset with synchronized views of the same scenes.</rdfs:comment>
+    <datasetURL rdf:resource="https://www.iro.umontreal.ca/~labimage/Dataset/"/>
+    <datasetName>Multicam Fall Dataset</datasetName>
+  </FallDataset>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1122"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#D_mm">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#URFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1229"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_6"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#datasetName">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>dataset name</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Dataset"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_513"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1806"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1294"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1862"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1310"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_162"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1220"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1254"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_314"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1147"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1770"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_26"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1213"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1935"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1930"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1341"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_886"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_486"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_424"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#boundingBoxX">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Annotation"/>
+    <rdfs:label>bounding box X</rdfs:label>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_484"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_71"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1564"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#frameIndex">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    <rdfs:label>frame index</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:comment>Index of the frame within the video/sequence.</rdfs:comment>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_154"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_370"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1878"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1230"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1188"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1890"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1190"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_626"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#accX">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorSample"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:label>accelerometer X</rdfs:label>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_465"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_759"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#reliabilityLevel">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#AnnotationSource"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_979"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_271"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#imageFilePath">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>image file path</rdfs:label>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1416"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1160"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1474"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_579"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_749"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1744"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasImageSequence">
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#ImageSequence"/>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Dataset"/>
+    <rdfs:label>has image sequence</rdfs:label>
+    <rdfs:comment>Links a dataset to an image sequence.</rdfs:comment>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1532"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#observedInEnv">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Event"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#Environment"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1509"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_842"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1795"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_694"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1505"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_493"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1342"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_999"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#involvesPerson">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Event"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#Person"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_812"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_835"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_182"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_965"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1908"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1413"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1010"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#bboxCenterY">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#FrameFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_743"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_914"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1814"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_807"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_512"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_452"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1531"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1389"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_456"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_641"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_539"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_190"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_409"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1315"/>
+  <PoseState rdf:about="http://example.org/fall-ontology#Lying">
+    <rdfs:label>Lying</rdfs:label>
+  </PoseState>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_120"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_140"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_294"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1760"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_265"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_718"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_997"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#isFallFrame">
+    <rdfs:comment>True if this frame is labeled as fall.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:label>is fall frame</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Annotation"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1944"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_255"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_764"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1884"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasLastFrame">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#TemporalSegment"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#timestamp">
+    <rdfs:label>timestamp</rdfs:label>
+    <rdfs:domain>
+      <rdf:Description rdf:nodeID="Na055a5efae62483891447558673a6412">
+        <owl:unionOf rdf:parseType="Collection">
+          <rdf:Description rdf:about="http://example.org/fall-ontology#ImageFrame"/>
+          <rdf:Description rdf:about="http://example.org/fall-ontology#SensorSample"/>
+        </owl:unionOf>
+      </rdf:Description>
+    </rdfs:domain>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1681"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#StandingPosture">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#PostureState"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1713"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1702"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1113"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_329"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_14"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1195"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1292"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#poseKeypointsJSON">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#PoseFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_729"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1424"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1875"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasPosture">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#PostureState"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1098"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_421"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1659"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1877"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#generatedBy">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorWindow"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#Person"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1763"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#performedBy">
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#Person"/>
+    <rdfs:label>performed by</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Event"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1439"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_345"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_325"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_578"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#timeStamp">
+    <rdfs:label>time stamp</rdfs:label>
+    <rdfs:comment>Time when the frame was captured.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_613"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1971"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1583"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_601"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#sensorType">
+    <rdfs:comment>e.g., accelerometer, gyroscope, combined unit, etc.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>sensor type</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorRecording"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_233"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/urfall#heightMM">
+    <rdfs:domain rdf:resource="http://example.org/urfall#Sample"/>
+    <rdfs:label>heightMM</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1816"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1223"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1574"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_278"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_769"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_629"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1504"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1046"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_526"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_596"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#urLabel">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#URFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1537"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1432"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1572"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1085"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1462"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#hasDurationSeconds">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#TemporalSegment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:comment>Duration of a temporal segment in seconds.</rdfs:comment>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_32"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_833"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_306"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_894"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1925"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1714"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_996"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1566"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1624"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1784"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_429"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_356"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1827"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_531"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1194"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_634"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_926"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_789"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1649"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_471"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#heightMM">
+    <rdfs:label>height (mm)</rdfs:label>
+    <rdfs:comment>Estimated height of the person in millimetres.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#FeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_450"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_547"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1349"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_412"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1655"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#labelText">
+    <rdfs:comment>Text label such as 'fall', 'walking', 'sitting' ...</rdfs:comment>
+    <rdfs:label>label text</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Annotation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_418"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_360"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1259"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_650"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1470"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1834"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#bboxWidth">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#FrameFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1312"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1651"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_604"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1352"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_522"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_101"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1724"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#confidenceScore">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Evidence"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1006"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_436"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1920"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#gyroY">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorSample"/>
+    <rdfs:label>gyroscope Y</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_113"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1343"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#poseConfidence">
+    <rdfs:label>pose confidence</rdfs:label>
+    <rdfs:comment>Confidence score from pose estimation or object detection model.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1998"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1091"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_10"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_839"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_899"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_719"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_847"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#LowVerticalSpeed">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#PoseFeatureVector"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1494"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_762"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasPoseState">
+    <rdfs:label>has pose state</rdfs:label>
+    <rdfs:comment>Pose state of the main person in the frame.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#PoseState"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_250"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1822"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_251"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1136"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1755"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_599"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_755"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_968"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_323"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1664"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1372"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1487"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#videoFilePath">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Video"/>
+    <rdfs:label>video file path</rdfs:label>
+    <rdfs:comment>Relative/absolute path or filename for video on local system.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1015"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1543"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/urfall#boundingBoxOccupancy">
+    <rdfs:domain rdf:resource="http://example.org/urfall#Sample"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:label>boundingBoxOccupancy</rdfs:label>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1952"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_711"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_813"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1004"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/urfall#sequenceName">
+    <rdfs:label>sequenceName</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://example.org/urfall#Sample"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_56"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_260"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1774"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1044"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1226"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1390"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1577"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1969"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1391"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_561"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#sequenceHasFrame">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#PostureSequence"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="http://example.org/fall-ontology#MultiModalFallEvidence">
+    <rdfs:comment>Aggregated evidence from video and sensors for a fall.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#Evidence"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1086"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1861"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1273"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_468"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1354"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/urfall#p40">
+    <rdfs:label>p40</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/urfall#Sample"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1809"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1241"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_355"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1934"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasEvidence">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Event"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#Evidence"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_124"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1768"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1361"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1161"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1639"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_685"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_379"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_272"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_203"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1979"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#TransitionPosture">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#PostureState"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_728"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1642"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1953"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1906"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_677"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_41"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1902"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1687"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1874"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_408"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1782"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#datasetURL">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Dataset"/>
+    <rdfs:label>dataset URL</rdfs:label>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_911"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_636"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#sequenceName">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#URFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_170"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_246"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1291"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_396"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1324"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1693"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1863"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_680"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_757"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1345"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1293"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1084"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_619"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_670"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1561"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_195"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_33"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_17"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1169"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_888"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1571"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_219"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_475"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_227"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_574"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_929"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasTemporalSegment">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Event"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#TemporalSegment"/>
+    <rdfs:comment>Frames span associated with an event.</rdfs:comment>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_470"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_2"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_767"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_611"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_715"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1514"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_989"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1972"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_508"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_165"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1893"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1211"/>
+  <FallDataset rdf:about="http://example.org/fall-ontology#SisFall_Dataset">
+    <datasetURL rdf:resource="https://pmc.ncbi.nlm.nih.gov/articles/PMC5298771/"/>
+    <sourcePaperURL rdf:resource="https://pmc.ncbi.nlm.nih.gov/articles/PMC5298771/"/>
+    <hasSensorRecording>
+      <SensorRecording rdf:about="http://example.org/fall-ontology#SisFall_SensorRecording_example">
+        <sensorType>Accelerometer + Gyroscope</sensorType>
+        <hasSensorSample rdf:resource="http://example.org/fall-ontology#SisFall_Sample_example"/>
+        <samplingRateHz rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">200.0</samplingRateHz>
+      </SensorRecording>
+    </hasSensorRecording>
+    <rdfs:comment>SisFall dataset with falls and ADLs focused on elderly subjects, with wearable sensors and some video.</rdfs:comment>
+    <datasetName>SisFall Dataset</datasetName>
+  </FallDataset>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_620"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1975"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_873"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1615"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1321"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1225"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_458"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_47"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1138"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1686"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_891"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_302"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1166"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_638"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1850"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1181"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_69"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1070"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1335"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_676"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_834"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1062"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_739"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_780"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1204"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1775"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1918"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1287"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1762"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_607"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_388"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_446"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1581"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1895"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1176"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1115"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1496"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1440"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1622"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_514"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1710"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_854"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1929"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_494"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_865"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1780"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1596"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_499"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1417"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_560"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#p40">
+    <rdfs:label>P40</rdfs:label>
+    <rdfs:comment>Ratio of points within first 40cm above floor to all points up to person height.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#FeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1102"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_480"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1167"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_690"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_478"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_642"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1739"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_457"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_772"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_400"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1031"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#ADLEvent">
+    <rdfs:comment>Activity of Daily Living (walking, sitting, etc.).</rdfs:comment>
+    <rdfs:label>ADL Event</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#Event"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#ManualAnnotation">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#AnnotationSource"/>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#samplingRateHz">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorRecording"/>
+    <rdfs:label>sampling rate (Hz)</rdfs:label>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_36"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#hasLabel">
+    <rdfs:label>label</rdfs:label>
+    <rdfs:comment>UR Fall label: -1 (not lying), 0 (falling), 1 (lying on the ground).</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#FeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1280"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1072"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_378"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1708"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1626"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1985"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#HighVerticalSpeed">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#PoseFeatureVector"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1634"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_905"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_605"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#producedBySource">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Annotation"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#AnnotationSource"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_273"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_876"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_369"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1901"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#gyroX">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorSample"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:label>gyroscope X</rdfs:label>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1718"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1880"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1694"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1938"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_45"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_820"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_386"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1135"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1481"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_802"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1933"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1088"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_794"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_296"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasSensorSample">
+    <rdfs:label>has sensor sample</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorRecording"/>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Person"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#SensorSample"/>
+    <rdfs:comment>Links a person to SisFall sensor samples.</rdfs:comment>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_826"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1539"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1732"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1608"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_939"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1887"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1214"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1950"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_803"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1296"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_758"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1815"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_852"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_588"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_268"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_321"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_509"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1175"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#modelName">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#FrameFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1963"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_284"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1616"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_144"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_401"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_65"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1849"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_266"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_878"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1839"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_698"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_142"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1024"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#environmentType">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Environment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasSensorWindow">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Event"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#SensorWindow"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1203"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_367"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasFirstFrame">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#TemporalSegment"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1667"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#bboxCenterX">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#FrameFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_63"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1847"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1316"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1414"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1736"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1234"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1172"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_771"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1480"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_116"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_29"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1132"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_472"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1556"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1309"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1620"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1468"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1740"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_668"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_653"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_420"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_980"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1781"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_722"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1783"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_773"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_482"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_595"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1104"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_454"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1076"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_775"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_333"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1454"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1250"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/urfall#maxStdXZ">
+    <rdfs:domain rdf:resource="http://example.org/urfall#Sample"/>
+    <rdfs:label>maxStdXZ</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_645"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#HighRiskEnvironment">
+    <rdfs:comment>E.g., slippery floor, bathroom, stairs.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#Environment"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_290"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_675"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1382"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_830"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#fallProbability">
+    <rdfs:label>fall probability</rdfs:label>
+    <rdfs:comment>Model-estimated probability that this frame corresponds to a fall.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1379"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_976"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_280"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_90"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_134"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasFeatureVector">
+    <rdfs:label>has feature vector</rdfs:label>
+    <rdfs:comment>Associates a frame with its extracted numeric features.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#FeatureVector"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1103"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1068"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1186"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1408"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_913"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1233"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1701"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_89"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_19"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1110"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_86"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_963"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_571"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1521"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1592"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1857"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#distanceMM">
+    <rdfs:label>distance to floor (mm)</rdfs:label>
+    <rdfs:comment>Distance of person centre to floor in millimetres.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#FeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1984"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_964"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1511"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#boundingBoxHeight">
+    <rdfs:label>bounding box height</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Annotation"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_586"/>
+  <PoseState rdf:about="http://example.org/fall-ontology#FallingTransition">
+    <rdfs:label>FallingTransition</rdfs:label>
+  </PoseState>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_16"/>
+  <FallRiskLevel rdf:about="http://example.org/fall-ontology#LowRisk">
+    <rdfs:label>LowRisk</rdfs:label>
+  </FallRiskLevel>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1305"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_931"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1047"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_430"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_210"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1206"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1841"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_249"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1158"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#isStartFrameOf">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#Event"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1804"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1488"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_229"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasAnnotation">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#Annotation"/>
+    <rdfs:label>has annotation</rdfs:label>
+    <rdfs:comment>Links a frame to an annotation describing its content.</rdfs:comment>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_93"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_956"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_151"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1666"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_518"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_998"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1199"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_50"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_872"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_232"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1552"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1277"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/urfall#label">
+    <rdfs:domain rdf:resource="http://example.org/urfall#Sample"/>
+    <rdfs:label>label</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1932"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1945"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1915"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_411"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_221"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1222"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_477"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_584"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1016"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_209"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_520"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_934"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1473"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_49"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_42"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#AutomaticAnnotation">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#AnnotationSource"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1456"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_805"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_516"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_225"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_253"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_496"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1392"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1231"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_906"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_159"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_535"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_283"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1173"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1540"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#describesEvent">
+    <rdfs:label>describes event</rdfs:label>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#Event"/>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Annotation"/>
+    <rdfs:comment>Links annotation to the event (Fall/ADL) it describes.</rdfs:comment>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1080"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_816"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_731"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_717"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_505"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_337"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1355"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#stdAccMag">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorWindow"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_332"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_778"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_440"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_256"/>
+  <FallDataset rdf:about="http://example.org/fall-ontology#Le2i_Fall_Dataset_KaggleVersion">
+    <datasetName>Le2i Fall Dataset - Kaggle IMVIA version</datasetName>
+    <rdfs:comment>Kaggle-hosted version of the Le2i fall dataset (processed/packaged form).</rdfs:comment>
+    <datasetURL rdf:resource="https://www.kaggle.com/datasets/tuyenldvn/falldataset-imvia"/>
+  </FallDataset>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_105"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1029"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_289"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#mediaURL">
+    <rdfs:label>media URL</rdfs:label>
+    <rdfs:comment>URL where the video can be accessed.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Video"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1803"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_413"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1038"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#boundingBoxOccupancy">
+    <rdfs:label>bounding box occupancy</rdfs:label>
+    <rdfs:comment>Ratio of pixels belonging to the person within the bounding box.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#FeatureVector"/>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#URFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1793"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1811"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_658"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1096"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1012"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1388"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasHealthCondition">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Person"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#HealthCondition"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_916"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_198"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_479"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1300"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1961"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1386"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1244"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_5"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_121"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1712"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#previousFrame">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <owl:inverseOf>
+      <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#nextFrame">
+        <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+        <rdfs:range rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+      </owl:ObjectProperty>
+    </owl:inverseOf>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_907"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1927"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_462"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_703"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1179"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1152"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_491"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_201"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1154"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_376"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_763"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_768"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_671"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1479"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1828"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#MediumRiskEnvironment">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#Environment"/>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasSensorRecording">
+    <rdfs:label>has sensor recording</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Dataset"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#SensorRecording"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1725"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_923"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_543"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1941"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_825"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1444"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_566"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_655"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_666"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1617"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1049"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_606"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_529"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_395"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_267"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1105"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#bboxHeight">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#FrameFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1662"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_581"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_957"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_78"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_893"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1910"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_24"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_770"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1855"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1765"/>
+  <owl:Ontology rdf:about="http://example.org/fall-ontology">
+    <rdfs:label>Fall Detection Datasets Ontology</rdfs:label>
+    <rdfs:comment>&#13;
+    Unified ontology for four fall detection datasets:&#13;
+    - UR Fall Detection&#13;
+    - Le2i Fall Dataset&#13;
+    - Multicam Fall Dataset&#13;
+    - SisFall Dataset&#13;
+&#13;
+    It supports description of datasets, videos, image frames, annotations&#13;
+    and sensor recordings. Attachments (images/videos) are referenced by URLs&#13;
+    or local file paths via data properties, not embedded as binary content.&#13;
+    </rdfs:comment>
+  </owl:Ontology>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_427"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_640"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_736"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_328"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1660"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_117"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_54"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_181"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1807"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1035"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_228"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_414"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1897"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_987"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1921"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#HighHeightToFloor">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#FrameFeatureVector"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1754"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/urfall#frameNumber">
+    <rdfs:domain rdf:resource="http://example.org/urfall#Sample"/>
+    <rdfs:label>frameNumber</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1323"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_389"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1854"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_114"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1202"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1255"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_336"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_375"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1707"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1506"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_701"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1350"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_919"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1595"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_311"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1075"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#NormalLyingState">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#LyingPosture"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_810"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1320"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_623"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_821"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_541"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1251"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1492"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_432"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_80"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1490"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1790"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1370"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_721"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1330"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1872"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1522"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1249"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1753"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#accZ">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:label>accelerometer Z</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorSample"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_206"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1515"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1336"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1398"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1999"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1904"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1510"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1746"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1191"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1123"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1682"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1823"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1263"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1502"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_766"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1766"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1109"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#verticalVelocity">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#PoseFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_392"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1145"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_827"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1550"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1242"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1674"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1836"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasFrame">
+    <rdfs:comment>Links a video or an image sequence to its frames.</rdfs:comment>
+    <rdfs:comment>Links a video to its image frames.</rdfs:comment>
+    <rdfs:label>has frame</rdfs:label>
+    <rdfs:domain>
+      <rdf:Description rdf:nodeID="Nedf50bfdbd06485cb314142855f7abbf">
+        <owl:unionOf rdf:parseType="Collection">
+          <rdf:Description rdf:about="http://example.org/fall-ontology#Video"/>
+          <rdf:Description rdf:about="http://example.org/fall-ontology#ImageSequence"/>
+        </owl:unionOf>
+      </rdf:Description>
+    </rdfs:domain>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Video"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#meanAccMag">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorWindow"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_867"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_435"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_864"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1951"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1867"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1882"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1903"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_515"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1594"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1210"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1948"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_331"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_119"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#LowRiskEnvironment">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#Environment"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_697"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1437"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_252"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1207"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_741"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1236"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_857"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_234"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1317"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1137"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_615"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1567"/>
+  <FallRiskLevel rdf:about="http://example.org/fall-ontology#MediumRisk">
+    <rdfs:label>MediumRisk</rdfs:label>
+  </FallRiskLevel>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1383"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1733"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/urfall#majorMinorRatio">
+    <rdfs:label>majorMinorRatio</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:domain rdf:resource="http://example.org/urfall#Sample"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_986"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_708"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_990"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_777"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_663"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1180"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_716"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1698"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1050"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1081"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#LowHeightToFloor">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#FrameFeatureVector"/>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#evidenceFromWindow">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorEvidence"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#SensorWindow"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_618"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1032"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1738"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1329"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1558"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#imageDownloadURL">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#ImageFrame"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <rdfs:label>image download URL</rdfs:label>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1709"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1605"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_485"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1692"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1431"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1866"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_714"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1114"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_536"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1007"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1053"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1669"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_346"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_551"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1069"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_696"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_897"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_554"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_341"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_263"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1467"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_533"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1711"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1761"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_55"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_108"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1911"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1445"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1017"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_786"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_497"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1923"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_438"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#ElderlyPerson">
+    <rdfs:comment>Person aged 65+ or with reduced mobility.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#Person"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1478"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_628"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1240"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1778"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1590"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1464"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1083"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1835"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_166"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_828"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_501"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_339"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1201"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1252"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_950"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1331"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1980"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1546"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1430"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_381"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_556"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1576"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1652"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1560"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_936"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1318"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_297"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_859"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_879"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_808"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1159"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_231"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_425"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_622"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_335"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#fallLabel">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorWindow"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1719"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_960"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1268"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1640"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1217"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_353"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_100"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_244"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_7"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1469"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1756"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_952"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1520"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#LowBodyTilt">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#PoseFeatureVector"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_122"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_674"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1118"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_627"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_818"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_550"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_407"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_687"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_83"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1981"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_213"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1786"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1037"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_678"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_868"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_451"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1433"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1265"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1011"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_871"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_167"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1493"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_843"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_95"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1358"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1119"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1990"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_723"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_359"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1471"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1450"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1215"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#maxStdXZ">
+    <rdfs:label>Max Std XZ</rdfs:label>
+    <rdfs:comment>Max standard deviation of points in X and Z (UR Fall feature).</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#FeatureVector"/>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#URFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_577"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_349"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1373"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1435"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_969"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1631"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1095"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_174"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1058"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_954"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1219"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1525"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1821"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_896"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1369"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/urfall#distanceMM">
+    <rdfs:domain rdf:resource="http://example.org/urfall#Sample"/>
+    <rdfs:label>distanceMM</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1364"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1976"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_319"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_171"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_155"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_795"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_281"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_889"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1907"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1066"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_568"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#modelVersion">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#FrameFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_235"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1758"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1079"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_988"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1518"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_600"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_651"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_143"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_797"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_316"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_669"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_391"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_971"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_704"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_205"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_403"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_46"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1600"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1970"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1928"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1842"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_320"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1043"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_970"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1978"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#SittingPosture">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#PostureState"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1142"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1126"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_793"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1074"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_344"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1602"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1986"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_593"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1380"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_537"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_68"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_194"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_98"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_573"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_82"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1695"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_464"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_967"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_557"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1853"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1117"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_569"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_357"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_87"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1002"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1133"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_974"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1120"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1116"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_625"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_946"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1162"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_173"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#gyroZ">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorSample"/>
+    <rdfs:label>gyroscope Z</rdfs:label>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1818"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_597"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1587"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_415"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1164"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_502"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_362"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_254"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_118"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_147"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1001"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_684"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1485"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1995"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1826"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_875"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_869"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_699"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1613"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1993"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#SuspectedFallEvent">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#FallEvent"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1767"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_460"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_837"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1791"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_610"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1879"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1146"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_787"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1683"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1599"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_737"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1374"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1227"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_972"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1612"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1174"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1960"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_279"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1570"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1517"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_657"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1684"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_585"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_673"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1141"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_817"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1063"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_288"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_85"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_664"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1272"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1789"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1443"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1988"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_621"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1087"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_552"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_804"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_902"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_422"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1501"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1844"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1348"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_904"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1527"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_30"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1089"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_67"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1942"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1402"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_555"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_860"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1128"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1360"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_943"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#mediaPath">
+    <rdfs:label>media path</rdfs:label>
+    <rdfs:comment>Local file system path of the video.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Video"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1009"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_111"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_742"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_216"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_695"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1852"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1603"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_562"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1788"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_975"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_511"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1401"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1748"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_21"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1208"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_179"/>
+  <owl:ObjectProperty rdf:about="http://example.org/fall-ontology#hasVideo">
+    <rdfs:comment>Links a dataset to one of its videos.</rdfs:comment>
+    <rdfs:label>has video</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#Dataset"/>
+    <rdfs:range rdf:resource="http://example.org/fall-ontology#Video"/>
+  </owl:ObjectProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_238"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_193"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1451"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1582"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_38"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_809"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1071"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_489"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1334"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1528"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_738"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1916"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_419"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1881"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_824"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_841"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1785"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_300"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_27"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1947"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_589"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1198"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1876"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_184"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_702"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_938"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_410"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_530"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1800"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1423"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1611"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_8"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_733"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_223"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_444"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1578"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1994"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_863"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#accY">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#SensorSample"/>
+    <rdfs:label>accelerometer Y</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1410"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_248"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_806"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1625"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_790"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1163"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_35"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_459"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_951"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_887"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_966"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_377"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1964"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_528"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_553"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1332"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1429"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1197"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1420"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1298"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_455"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_133"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_175"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_983"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_326"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1271"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1805"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_838"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1124"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1005"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_930"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_982"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1886"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_239"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_609"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_949"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1553"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1568"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_978"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_727"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_937"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_580"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_732"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_258"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1055"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_200"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_981"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1425"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_76"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_490"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_230"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_991"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_384"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1171"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1643"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_442"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1460"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_993"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1831"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1637"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1337"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_862"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1858"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_679"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1949"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1168"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_298"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_836"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_476"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_463"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1313"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1407"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#P40_ratio">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#URFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_994"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_293"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_503"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1856"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_131"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_958"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_310"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1182"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1621"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1974"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1529"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1461"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_504"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1438"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_582"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_358"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_222"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1100"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1239"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_390"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_656"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1619"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1303"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1048"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1689"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_269"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_801"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_846"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_745"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1409"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1376"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1466"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_908"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_726"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1919"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1041"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_672"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1670"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_81"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_443"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1534"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_925"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_307"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1232"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1134"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_944"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1614"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1860"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1446"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_788"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_765"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1476"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_689"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1491"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_365"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_898"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1973"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_523"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_933"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_850"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1729"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1757"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_665"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_149"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_125"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1447"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_892"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_286"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_75"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1051"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1808"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_382"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1508"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1455"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_799"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1000"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1276"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_402"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_96"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_961"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_28"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_187"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1264"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1183"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1794"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_791"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1940"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1356"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1023"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_313"/>
+  <owl:DatatypeProperty rdf:about="http://example.org/fall-ontology#H_mm">
+    <rdfs:domain rdf:resource="http://example.org/fall-ontology#URFeatureVector"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </owl:DatatypeProperty>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_185"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_700"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_164"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1792"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1077"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_37"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_318"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_351"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_426"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1353"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_760"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_261"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_23"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1165"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_632"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_13"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_498"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1366"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1365"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_487"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_74"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#HighBodyTilt">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#PoseFeatureVector"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1545"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_58"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_924"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1837"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1381"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1544"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1452"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1256"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1565"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_348"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_449"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1838"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1680"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_217"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1956"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1290"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_322"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1864"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1579"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_152"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1013"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#FallLikeShape">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#URFeatureVector"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_538"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1387"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#ConfirmedFallEvent">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#FallEvent"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1459"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_917"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1869"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_334"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_77"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_148"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_774"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_437"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1737"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_309"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_492"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_441"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_364"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1248"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_315"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_312"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_912"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_380"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_517"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1589"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1715"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1270"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_180"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1028"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_132"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_434"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_303"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1636"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_631"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_107"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_603"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_935"/>
+  <FallRiskLevel rdf:about="http://example.org/fall-ontology#HighRisk">
+    <rdfs:label>HighRisk</rdfs:label>
+  </FallRiskLevel>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_199"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1871"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_72"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_688"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1185"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_614"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_363"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1548"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_814"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_59"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1421"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1253"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1868"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1427"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1143"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_693"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_744"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_136"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_417"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1555"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_928"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_243"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1787"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_545"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_247"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1295"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_354"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1052"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1483"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1575"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1399"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_186"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1284"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1742"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_308"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_88"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_189"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_630"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1541"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_31"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_130"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1367"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_848"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_682"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1679"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1153"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_103"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1989"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1635"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1750"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1477"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_510"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_275"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_135"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_22"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1820"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_99"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1274"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1056"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1894"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_342"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1129"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1082"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1905"/>
+  <FallDataset rdf:about="http://example.org/fall-ontology#Le2i_Fall_Dataset">
+    <datasetName>Le2i Fall Detection Dataset (IMVia / CNRS LE2I)</datasetName>
+    <rdfs:comment>Le2i fall dataset with recordings in home, office, coffee room and lecture room.</rdfs:comment>
+    <datasetURL rdf:resource="http://le2i.cnrs.fr/Fall-detection-Dataset"/>
+    <hasVideo>
+      <Video rdf:about="http://example.org/fall-ontology#Le2i_Video_example">
+        <videoFilePath>Le2i/home/fall01.avi</videoFilePath>
+      </Video>
+    </hasVideo>
+  </FallDataset>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1073"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_224"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1656"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_783"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_851"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1453"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_984"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1218"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1779"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_710"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#MobilityImpairment">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#HealthCondition"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_172"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_292"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1987"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_102"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1912"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_639"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1769"/>
+  <owl:Ontology rdf:about="http://example.org/urfall#UrFallOntology">
+    <rdfs:label>UR Fall Detection Ontology (Sample 2000)</rdfs:label>
+  </owl:Ontology>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1121"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_955"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1078"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_735"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1749"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1700"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1645"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1658"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_368"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1896"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1327"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_782"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1297"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_572"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_191"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1825"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1418"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1093"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1419"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1368"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_922"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_301"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1436"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1067"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_110"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_594"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1178"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1937"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1148"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1395"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1851"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1027"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1449"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1442"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1523"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1610"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1125"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1257"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_241"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1673"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_686"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_317"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_66"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1498"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_576"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1585"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_156"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1246"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_756"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1262"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1338"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1685"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_207"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1799"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_262"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1606"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1668"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_617"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1536"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_549"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_667"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_883"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_245"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1278"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1722"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1845"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_128"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1646"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1196"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_97"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1891"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1563"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1375"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_53"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1796"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_242"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1495"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_633"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1346"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1623"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_343"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_287"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1486"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_220"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_959"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_404"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#Le2iFeatureVector">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#FrameFeatureVector"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1061"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1848"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_874"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_340"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1547"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1690"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_903"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_212"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1676"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_84"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_853"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1597"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1513"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_753"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1475"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1917"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_567"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_139"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_347"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1039"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1151"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1428"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_683"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_602"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_643"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1516"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_527"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_583"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_792"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_909"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_208"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1026"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1846"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_177"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_858"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_940"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1644"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_112"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_945"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1747"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1371"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1008"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1889"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1221"/>
+  <PoseState rdf:about="http://example.org/fall-ontology#Standing">
+    <rdfs:label>Standing</rdfs:label>
+  </PoseState>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1573"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1802"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1584"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_495"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#LyingOnFloorState">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#LyingPosture"/>
+  </owl:Class>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1059"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1764"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_123"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_659"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_295"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_915"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_519"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1618"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1716"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1328"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1200"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_385"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1962"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_64"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1150"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1819"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_161"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_910"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1900"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1562"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1099"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1957"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_900"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_720"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_115"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_270"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1965"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1108"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_15"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1106"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_350"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1776"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_197"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1042"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_214"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_70"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_691"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1057"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_79"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1977"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1593"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1675"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_661"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_856"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1014"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_570"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1741"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_453"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_861"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_204"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1378"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1607"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1156"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_724"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1551"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_397"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_921"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_870"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1865"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_881"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1549"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_734"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_953"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1829"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_106"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1306"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_548"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_473"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1840"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1801"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1771"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1235"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_466"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_330"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_264"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_127"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1678"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_542"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_129"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_811"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1326"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_428"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1641"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1992"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_962"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1149"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_941"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1288"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1535"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1484"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1441"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1065"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1557"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_192"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_815"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1688"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1996"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1131"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1982"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1654"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1661"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_52"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1289"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_259"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_840"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_277"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1092"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1422"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1672"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_592"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_973"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1519"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1192"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_137"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_612"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_196"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1018"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_0"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_918"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_44"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_237"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1377"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_748"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_540"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1524"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1588"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_282"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1243"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1696"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1699"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1720"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1899"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_109"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1406"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_327"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1638"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1832"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1870"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_474"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_62"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_521"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_927"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1021"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_649"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_447"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1888"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1489"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_153"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1604"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_532"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_942"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1040"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1734"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_34"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_855"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1703"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1913"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1883"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_168"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1512"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1034"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_877"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_394"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1663"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1691"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1677"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1824"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1396"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_361"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1101"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1777"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1507"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1260"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_947"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1936"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1926"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1726"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1939"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_488"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_845"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_305"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1629"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1591"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1648"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_534"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_9"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_467"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1873"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1650"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1286"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_507"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_383"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_796"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_751"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_750"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_338"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1735"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_291"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1892"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1628"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_712"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1601"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_506"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1393"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1302"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_92"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_895"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_608"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1314"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1090"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1997"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1266"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_104"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1177"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1020"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1924"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_575"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_558"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_12"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1267"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1209"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1339"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1434"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1097"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_188"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_160"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1030"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1946"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1308"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1983"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1325"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1299"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_39"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_844"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1554"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1810"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_461"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_890"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1340"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1127"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1170"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_648"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_524"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1931"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_20"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1885"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1586"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_901"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_591"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_94"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_163"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1609"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_590"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_652"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_215"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1025"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_500"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_176"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1144"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_366"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_387"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_183"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1752"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1943"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1130"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_40"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1279"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1045"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_880"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_563"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_431"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_57"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1322"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1247"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1363"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1019"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1728"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_637"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1347"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_776"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1155"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_730"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1359"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1723"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_4"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1966"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1958"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1282"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_849"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_644"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1385"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1319"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_18"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_169"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1362"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_654"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_405"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_146"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_707"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1157"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_829"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_423"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_91"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1813"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_469"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1301"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_274"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1745"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_448"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1054"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_598"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_3"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_624"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1704"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_823"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1311"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_126"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_635"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_740"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_211"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_681"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1036"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1922"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1304"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1261"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_544"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1384"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_832"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1833"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_784"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1959"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_646"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1773"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_616"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1759"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_218"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_285"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1405"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_761"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1632"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1968"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_746"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1228"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1111"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1140"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1394"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_920"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_706"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_406"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_433"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1706"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1224"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_483"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_692"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1647"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_276"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_866"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1094"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1060"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_226"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1212"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1497"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_546"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_141"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_647"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1357"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1187"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_150"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1991"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1457"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_779"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1333"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1630"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_985"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1404"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1954"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1772"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1412"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_525"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_371"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_995"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1743"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_11"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1898"/>
+  <ns1:Sample rdf:about="http://example.org/urfall#sample_1798"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#Evidence">
+    <rdfs:label>Evidence</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#TemporalSegment">
+    <rdfs:label>Temporal Segment</rdfs:label>
+    <rdfs:comment>A contiguous span of frames used for temporal reasoning.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#Dataset">
+    <rdfs:comment>Any dataset used in fall detection research.</rdfs:comment>
+    <rdfs:label>Dataset</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#ImageFrame">
+    <rdfs:label>Image Frame</rdfs:label>
+    <rdfs:comment>Single frame (image) from video or image sequence.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#PostureSequence">
+    <rdfs:label>Posture Sequence</rdfs:label>
+    <rdfs:comment>Sequence of postures of a person over time.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#FallRiskLevel">
+    <rdfs:label>Fall Risk Level</rdfs:label>
+    <rdfs:comment>Qualitative risk level (Low, Medium, High) associated with a fall event.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#Event"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#FeatureVector">
+    <rdfs:label>Feature Vector</rdfs:label>
+    <rdfs:comment>Numeric features extracted from a frame (UR Fall / Le2i / Multicam / SisFall).</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#LyingPosture">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#PostureState"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#URFeatureVector">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#FrameFeatureVector"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#FallEvent">
+    <rdfs:comment>Event where a person falls.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#Event"/>
+    <rdfs:label>Fall Event</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#PostureState"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#VideoEvidence">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#Evidence"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#SensorRecording">
+    <rdfs:comment>A recording session from wearable sensors (e.g., in SisFall).</rdfs:comment>
+    <rdfs:label>Sensor Recording</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#SensorSample">
+    <rdfs:label>Sensor Sample</rdfs:label>
+    <rdfs:comment>Single time-stamped sample from sensors (accelerometer, gyroscope, etc.).</rdfs:comment>
+    <rdfs:comment>Low-level sensor sample (e.g. SisFall accelerometer/gyroscope).</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#Event">
+    <rdfs:label>Event</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#FallDataset">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#Dataset"/>
+    <rdfs:label>Fall Dataset</rdfs:label>
+    <rdfs:comment>Dataset specifically containing falls and activities of daily living (ADLs).</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#Video">
+    <rdfs:comment>A video recording, e.g., MP4/AVI file.</rdfs:comment>
+    <rdfs:label>Video</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#Person">
+    <rdfs:label>Person</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#PoseState">
+    <rdfs:label>Pose State</rdfs:label>
+    <rdfs:comment>Abstract pose state for a person in a frame (Standing, Sitting, Lying, FallingTransition).</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#ImageSequence">
+    <rdfs:label>Image Sequence</rdfs:label>
+    <rdfs:comment>A sequence of images/frames, possibly extracted from video.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#Annotation">
+    <rdfs:comment>Metadata describing what is happening in a frame or video (fall, bounding box, etc.).</rdfs:comment>
+    <rdfs:label>Annotation</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#Environment">
+    <rdfs:label>Environment</rdfs:label>
+    <rdfs:comment>Physical setting such as home, office, coffee room, lecture room, etc.</rdfs:comment>
+  </owl:Class>
+  <SensorSample rdf:about="http://example.org/fall-ontology#SisFall_Sample_example">
+    <gyroX rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.01</gyroX>
+    <gyroZ rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-0.02</gyroZ>
+    <accZ rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9.81</accZ>
+    <accX rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.12</accX>
+    <accY rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-0.03</accY>
+    <gyroY rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.00</gyroY>
+    <timestamp rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-01T12:00:00+00:00</timestamp>
+  </SensorSample>
+  <owl:Class rdf:about="http://example.org/fall-ontology#FrameFeatureVector"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#SensorEvidence">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#Evidence"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#HealthCondition"/>
+  <owl:Class rdf:about="http://example.org/urfall#Sample">
+    <rdfs:label>DepthFrameSample</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#PoseFeatureVector">
+    <rdfs:subClassOf rdf:resource="http://example.org/fall-ontology#FrameFeatureVector"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/fall-ontology#SensorWindow"/>
+  <owl:Class rdf:about="http://example.org/fall-ontology#AnnotationSource"/>
+</rdf:RDF>
